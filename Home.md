@@ -8,3 +8,4 @@ gcc amd64-xtoolchain-gcc
 Manual pages:
   * https://man.freebsd.org/build
   * https://man.freebsd.org/development
+  * https://man.freebsd.org/hier
