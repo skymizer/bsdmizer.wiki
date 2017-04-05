@@ -24,4 +24,4 @@ size
 * https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=218206
 
 notes:
-* bsd's msum is already use `-O2`
+* freebsd's msum is already using `-O2`
