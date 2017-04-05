@@ -24,4 +24,11 @@ size
 * https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=218206
 
 notes:
-* freebsd's msum is already using `-O2`
+* freebsd's msun is already using `-O2`
+* for `make install` in src/lib/msun, should comment out these:
+```
+.if ${MK_TESTS} != "no"
+SUBDIR+=	tests
+.endif
+```
+in Makefile first.
