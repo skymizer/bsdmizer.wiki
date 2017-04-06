@@ -32,3 +32,6 @@ SUBDIR+=	tests
 .endif
 ```
 in Makefile first.
+
+Results:
+* https://gist.github.com/anonymous/0498115cc9240616efa2d87325977f6b
