@@ -25,13 +25,6 @@ size
 
 notes:
 * freebsd's msun is already using `-O2`
-* for `make install` in src/lib/msun, should comment out these:
-```
-.if ${MK_TESTS} != "no"
-SUBDIR+=	tests
-.endif
-```
-in Makefile first.
 
 Results:
 * https://gist.github.com/anonymous/0498115cc9240616efa2d87325977f6b
