@@ -14,8 +14,7 @@ Get the latest good-to-build revision: (jq package needed)
 ```
 curl -s https://ci.freebsd.org/job/FreeBSD-head-amd64-build/lastStableBuild/api/json | jq '.changeSet.revisions[0].revision'
 ```
-
-performance
+# Target libraries for run-time tuning
 * msun
 * libz
 * libarchive
