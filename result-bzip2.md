@@ -19,27 +19,28 @@ lwhsu@bsdmizer-1:~/bsdmizer/project/source/ws-O2 > sh -x run.sh
 + R=''
 + jot 3
 + sudo 'LD_PRELOAD=/home/lwhsu/bsdmizer/project/source/ws-O2/obj/usr/home/lwhsu/bsdmizer/freebsd/lib/libbz2/libbz2.so.4' dtrace -s bzip2-bench.d -c '/home/lwhsu/bsdmizer/project/source/ws-O2/obj/usr/home/lwhsu/bsdmizer/freebsd/usr.bin/bzip2/bzip2 -k -9 ./data'
-+ T=2412140021
++ T=1498333149
 + diff ../../../benchmark/bzip2/data.bz2.orig data.bz2
 + [ 0 -ne 0 ]
 + rm -f data.bz2
-+ R='2412140021\n'
++ R='1498333149\n'
 + sudo 'LD_PRELOAD=/home/lwhsu/bsdmizer/project/source/ws-O2/obj/usr/home/lwhsu/bsdmizer/freebsd/lib/libbz2/libbz2.so.4' dtrace -s bzip2-bench.d -c '/home/lwhsu/bsdmizer/project/source/ws-O2/obj/usr/home/lwhsu/bsdmizer/freebsd/usr.bin/bzip2/bzip2 -k -9 ./data'
-+ T=2322790765
++ T=1516639872
 + diff ../../../benchmark/bzip2/data.bz2.orig data.bz2
 + [ 0 -ne 0 ]
 + rm -f data.bz2
-+ R='2412140021\n2322790765\n'
++ R='1498333149\n1516639872\n'
 + sudo 'LD_PRELOAD=/home/lwhsu/bsdmizer/project/source/ws-O2/obj/usr/home/lwhsu/bsdmizer/freebsd/lib/libbz2/libbz2.so.4' dtrace -s bzip2-bench.d -c '/home/lwhsu/bsdmizer/project/source/ws-O2/obj/usr/home/lwhsu/bsdmizer/freebsd/usr.bin/bzip2/bzip2 -k -9 ./data'
-+ T=2327570529
++ T=1611540366
 + diff ../../../benchmark/bzip2/data.bz2.orig data.bz2
 + [ 0 -ne 0 ]
 + rm -f data.bz2
-+ R='2412140021\n2322790765\n2327570529\n'
++ R='1498333149\n1516639872\n1611540366\n'
 + rm -f ./data
-+ printf '2412140021\n2322790765\n2327570529\n'
++ printf '1498333149\n1516639872\n1611540366\n'
 + sort -n
 + head -n 2
 + tail -n 1
-2327570529
+1516639872
 ```
+
