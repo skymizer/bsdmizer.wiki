@@ -21,9 +21,9 @@ The are some basic commands you must know it.
 
 ## Binding a toolchain
 Before initializing a project, you have to tell princess the toolchain you are going to use. Princess must know the toolchain you are going to build the project, then it can tell all the other servers how to remember, modify and reproduce all compiler flags on the command line.
-
+```
   $ sudo princess -add `which gcc` # binding the system gcc
-
+```
 Princess will move original gcc binary to `which gcc`.bin.skymizer and create a symbolic linkage from `which gcc` to a special tool `burglar`. burglar will remember all commands to the gcc.
 
 If you want to unbind the toolchain, you can do that:
@@ -31,7 +31,49 @@ If you want to unbind the toolchain, you can do that:
  $ sudo princess -remove `which gcc` #unbind the system gcc
 ```
 ## Initialization of a project
+```
 $ princess -init [directory of project]
+```
+```
+$ princess -build [commands]
+```
+For example, you can do like this:
+```
+$ princess -build make
+```
+Or you can write a script to build the project and specify it to princess
+```
+$ princess -build-with ./build_script.sh
+```
+
+## Run a project
+There are two important tools - like and dislike - to tell wizard your favor.
+```
+like [floating point number]
+dislike [floating point number]
+```
+You can use them in a script. For example, if I want smaller the execution time of bzip2, then I can write a run script like this:
+```
+#!/bin/bash
+SCORE=`time bizip2 | grep real | cut -f 2`
+dislike $SCORE
+```
+Smaller execution time means faster and better. We can use dislike to tell wizard we favor a smaller one.
+
+Then you can use `princess -run-with ./run_script.sh` to set up the run script.
+
+## Optimize and submit
+After you are setting up the workspace, you can start optimizing the project on your machine.
+```
+$ princess -start
+```
+This command will create local knight server and do the trail run. If every thing is settled well, you can submit it to github:
+```
+$princess -submit
+```
+
+It will create a pull-request on github and we will accept it after review.
+
 
 ## Build the project
 
