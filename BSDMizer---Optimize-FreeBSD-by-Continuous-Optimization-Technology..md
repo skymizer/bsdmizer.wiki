@@ -34,19 +34,33 @@ If you want to unbind the toolchain, you can do that:
 ```
 $ princess -init [directory of project]
 ```
+This command creates an embedded database - cassette.db - to remember all following instructions on the project.
+
+### Tell princess how to build the project
+Telling princess how to build the project is easy. You can tell princess the build command or give princess the build script.
+
+This tell princess the build command:
 ```
 $ princess -build [commands]
 ```
 For example, you can do like this:
 ```
-$ princess -build make
+$ princess -build make -j4
 ```
-Or you can write a script to build the project and specify it to princess
+Then princess will do a trail build. It will call `make -j4` on the workspace. If the build success, then the command will be remembered in cassette database.
+
+The other way is writing a script build the project and specify it to princess
 ```
 $ princess -build-with ./build_script.sh
 ```
+Princess will execute the build script and check it into the cassette database as well.
 
-## Run a project
+## Evaluate a project
+To evaluate a project, you need to tell princess
+ * how to run, and
+ * how to evaluate the performance.
+
+### How to evaluate a project
 There are two important tools - like and dislike - to tell wizard your favor.
 ```
 like [floating point number]
