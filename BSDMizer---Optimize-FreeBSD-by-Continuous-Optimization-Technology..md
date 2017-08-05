@@ -69,7 +69,7 @@ dislike [floating point number]
 You can use them in a script. For example, if I want smaller the execution time of bzip2, then I can write a run script like this:
 ```
 #!/bin/bash
-SCORE=`{time ls -l > /dev/null; } 2>&1 | grep real | cut -f 2`
+SCORE=`{time bzip2 -z ./target.file > /dev/null; } 2>&1 | grep real | cut -f 2`
 dislike $SCORE
 ```
 Smaller execution time means faster and better. We can use dislike to tell wizard we favor a smaller one.
