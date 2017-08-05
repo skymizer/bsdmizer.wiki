@@ -1,5 +1,4 @@
-Welcome to the bsdmizer wiki!
-
+#
 https://github.com/freebsd/freebsd-ci/blob/master/jobs/FreeBSD-head-amd64-gcc/build.sh#L18
 
 gcc amd64-xtoolchain-gcc
