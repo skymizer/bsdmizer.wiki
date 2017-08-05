@@ -27,9 +27,9 @@ Before initializing a project, you have to tell princess the toolchain you are g
 Princess will move original gcc binary to `which gcc`.bin.skymizer and create a symbolic linkage from `which gcc` to a special tool `burglar`. burglar will remember all commands to the gcc.
 
 If you want to unbind the toolchain, you can do that:
-
- `$ sudo princess -remove `which gcc` #unbind the system gcc`
- 
+```
+ $ sudo princess -remove `which gcc` #unbind the system gcc
+```
 ## Initialization of a project
 $ princess -init [directory of project]
 
