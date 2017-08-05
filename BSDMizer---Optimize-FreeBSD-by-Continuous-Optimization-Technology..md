@@ -28,7 +28,7 @@ Princess will move original gcc binary to `which gcc`.bin.skymizer and create a 
 
 If you want to unbind the toolchain, you can do that:
 
- `$ sudo princess -remove \`which gcc\` #unbind the system gcc`
+ `$ sudo princess -remove ``which gcc`` #unbind the system gcc`
  
 ## Initialization of a project
 $ princess -init [directory of project]
