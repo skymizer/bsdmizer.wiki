@@ -85,7 +85,7 @@ $ princess -start
 ```
 This command will create local knight server and do the trail run. If every thing is settled well, you can submit it to github:
 ```
-$princess -submit
+$ princess -submit
 ```
 
 It will create a pull-request on github and we will accept it after review.
