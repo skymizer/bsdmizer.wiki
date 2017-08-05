@@ -1,7 +1,9 @@
 BSDMizer leverages existing building and testing infrastructure, along with DTrace to drive compilers trying variant flag sequences, and leads to optimal release image. As more time we invest, the image continuously becomes better and better, in execution time or in code size, depending on the direction of performance test cases. We have already accelerated /usr/bin/bzip2 to 55%, and we will soon apply bsdmizer on the other critical libraries and kernel, esp. network part. The resulting optimal compilation flag sequences will be available as a source build option. In our imagination, bsdmizer will create a new development cycle: Heroes write performance test cases first, bsdmizer feedbacks effective compiler flag sequences, and then all people gain performance improvement at the happy end.
 
 # How it works
+The high-level concept of BSDMizer is a kind of iterative compiler - that is, a compiler that optimizes target program by trying million combination of compiler flags. GCC has more than 250 optimizing passes, but users usually use only less than 50 of them. The exploration space of option combination is extremely large - 2^250 ~= 10^60 - and it is impossible to find the best compiler flags by exhaustively search.
 
+BSDMizer leverages machine learning, high-performance computing and performance guide optimization to find the best compiler flags in a acceptable time. 
 
 https://github.com/freebsd/freebsd-ci/blob/master/jobs/FreeBSD-head-amd64-gcc/build.sh#L18
 
