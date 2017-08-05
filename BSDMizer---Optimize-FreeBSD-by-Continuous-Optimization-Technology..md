@@ -16,7 +16,24 @@ Users use **princess** to initialize a project. Users must tell princess two thi
 
 Princess will submit these information to github, then our Knight machine is going to fetch these information and initialize a workspace to optimize the project. During Knight's optimization, it requests compiler flags from Wizard. Wizard will recommends the best compiler flags to knight. When knight completes a build, it sends the executable program to Dragon. Then the dragon server will run the program and evaluate its performance. Wizard will uses these evaluation results to adjust the recommendation for the next build.
 
+# How to use Princess
+The are some basic commands you must know it.
 
+## Binding a toolchain
+Before initializing a project, you have to tell princess the toolchain you are going to use. Princess must know the toolchain you are going to build the project, then it can tell all the other servers how to remember, modify and reproduce all compiler flags on the command line.
+
+  $ sudo princess -add `which gcc` # binding the system gcc
+
+Princess will move original gcc binary to `which gcc`.bin.skymizer and create a symbolic linkage from `which gcc` to a special tool `burglar`. burglar will remember all commands to the gcc.
+
+If you want to unbind the toolchain, you can do that:
+
+  $ sudo princess -remove `which gcc` #unbind the system gcc
+ 
+## Initialization of a project
+$ princess -init [directory of project]
+
+## Build the project
 
 # Rest Staffs
 https://github.com/freebsd/freebsd-ci/blob/master/jobs/FreeBSD-head-amd64-gcc/build.sh#L18
