@@ -14,7 +14,9 @@ Users use **princess** to initialize a project. Users must tell princess two thi
 1. how to build the project
 2. how to evaluate the project's performance.
 
-Princess will submit these information to github, then our Knight machine is going to fetch these information and initialize to build the project. 
+Princess will submit these information to github, then our Knight machine is going to fetch these information and initialize a workspace to optimize the project. During Knight's optimization, it requests compiler flags from Wizard. Wizard will recommends the best compiler flags to knight. When knight completes a build, it sends the executable program to Dragon. Then the dragon server will run the program and evaluate its performance. Wizard will uses these evaluation results to adjust the recommendation for the next build.
+
+
 
 # Rest Staffs
 https://github.com/freebsd/freebsd-ci/blob/master/jobs/FreeBSD-head-amd64-gcc/build.sh#L18
