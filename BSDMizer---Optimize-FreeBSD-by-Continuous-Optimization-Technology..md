@@ -3,8 +3,15 @@ BSDMizer leverages existing building and testing infrastructure, along with DTra
 # How it works
 The high-level concept of BSDMizer is a kind of iterative compiler - that is, a compiler that optimizes target program by trying million combination of compiler flags. GCC has more than 250 optimizing passes, but users usually use only less than 50 of them. The exploration space of option combination is extremely large - 2^250 ~= 10^60 - and it is impossible to find the best compiler flags by exhaustively search.
 
-BSDMizer leverages machine learning, high-performance computing and performance guide optimization to find the best compiler flags in a acceptable time. 
+BSDMizer leverages machine learning, high-performance computing and performance guide optimization to find the best compiler flags in a acceptable time. There are three kinds of servers and one tool in BSDMizer
+  * compiler server (**knight**),
+  * evaluation server (**dragon**),
+  * machine learning server (**wizard**), and
+  * a control tool (**princess**).
 
+The conceptual metaphor comes from an old RPG vedio game - _Dragon Quest_.
+
+# Rest Staffs
 https://github.com/freebsd/freebsd-ci/blob/master/jobs/FreeBSD-head-amd64-gcc/build.sh#L18
 
 gcc amd64-xtoolchain-gcc
