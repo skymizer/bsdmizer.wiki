@@ -10,7 +10,9 @@ BSDMizer leverages machine learning, high-performance computing and performance 
   * a control tool (**princess**).
 
 The conceptual metaphor comes from an old RPG vedio game - _Dragon Quest_.
-Users use **princess** to initialize a project. Users must tell princess two things
+Users use **princess** to initialize a project; **knight** and **wizard** responses the quest to optimize the project; **dragon** evaluates the results.
+
+Users must tell princess two things
 1. how to build the project
 2. how to evaluate the project's performance.
 
