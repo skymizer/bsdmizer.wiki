@@ -10,6 +10,11 @@ BSDMizer leverages machine learning, high-performance computing and performance 
   * a control tool (**princess**).
 
 The conceptual metaphor comes from an old RPG vedio game - _Dragon Quest_.
+Users use **princess** to initialize a project. Users must tell princess two things
+1. how to build the project
+2. how to evaluate the project's performance.
+
+Princess will submit these information to github, then our Knight machine is going to fetch these information and initialize to build the project. 
 
 # Rest Staffs
 https://github.com/freebsd/freebsd-ci/blob/master/jobs/FreeBSD-head-amd64-gcc/build.sh#L18
