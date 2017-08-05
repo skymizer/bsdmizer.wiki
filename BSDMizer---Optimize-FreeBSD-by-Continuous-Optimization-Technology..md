@@ -92,15 +92,23 @@ It will create a pull-request on github and we will accept it after review.
 We optimize multiple critical libraries in FreeBSD. Here are some experimental results
 
 ## bzip2
+55% improvement in compression/decompression
 
 ## msun
 
 ## Redis
-
+7% improvement in LPUSH
+18% improvement in MSET
 ## MySQL - InnoDB and MyISAM
+18% in InnoDB mixmode
+12% in MyISAM select operator
 
 ## PostgreSQL
+17% in PostgreSQL mixmode
 
+# BSD.TW
+https://bsdtw.org/
+comming soon
 ## Build the project
 
 # Rest Staffs
